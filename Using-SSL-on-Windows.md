@@ -1,0 +1,1 @@
+Please refer to: https://github.com/jchristn/WatsonWebserver/wiki/Using-SSL-on-Windows
